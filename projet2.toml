@@ -1,0 +1,12 @@
+[project]
+name = "projet1"
+version = "0.1.0"
+description = "Projet Open Classroom - Analyse des données de système éducatif."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "ipykernel>=7.1.0",
+    "jupyterlab>=4.5.0",
+    "pandas>=2.3.3",
+    "seaborn",
+]
